@@ -1,0 +1,3 @@
+# licenca-divergente
+
+Licenca: MIT
